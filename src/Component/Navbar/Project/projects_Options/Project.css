@@ -1,0 +1,71 @@
+.project-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px 30px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+.project-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1a73e8;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.project-desc {
+  font-size: 1rem;
+      color: #f3eeeea8;
+  text-align: center;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.project-section {
+  margin-bottom: 25px;
+}
+
+.section-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: aqua;
+  border-left: 4px solid #1a73e8;
+  padding-left: 8px;
+}
+
+.tech-list,
+.highlight-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tech-list li,
+.highlight-list li {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.564);
+  margin: 6px 0;
+  padding-left: 20px;
+  position: relative;
+}
+
+.tech-list li::before,
+.highlight-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #1a73e8;
+  font-weight: bold;
+}
+
+
+
+@media(max-width:900px){
+  .project-page{
+    border: none;
+  }
+}

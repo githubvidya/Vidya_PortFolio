@@ -1,0 +1,260 @@
+.footer_container{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 -4px 1px -2px rgba(237, 237, 237, 0.844);
+}
+
+.skills_container_main{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer{
+    width: 95%;
+    height: 100%;
+    display: flex;
+}
+
+.first_section{
+    width: 50%;
+    height: fit-content;
+    margin: 1% 1%;
+    display: flex;
+    padding: 2px 5px;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.first_section p{
+    line-height: 20px;
+    color: rgba(255, 255, 255, 0.656);
+    font-size: 1rem;
+}
+
+.skills_section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.skills_title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.all_footer_address_skills{
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid rgba(245, 222, 179, 0.38);
+}
+
+.footer_about_address{
+    display: flex;
+    width: 100%;
+}
+
+.skills_container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.skills_container h2{
+    margin-bottom: 1%;
+}
+
+.skill_card {
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    color: black;
+    font-size: 1rem;
+    font-weight: 800;
+    padding: 15px 20px;
+    background-color: #f5f5f587;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: default;
+}
+
+.skill_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.skill_name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.second_section{
+    width: 50%;
+    height: fit-content;
+    padding: 2px 10px;
+    margin: 1% 1%;
+    border-left: 1px solid wheat;
+}
+
+.content_midia{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 15px 10px;
+}
+
+.content_midia .content_midia_span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content_midia_span .Link{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin: 10px;
+    font-size: 24px;
+    color: #333;
+    text-decoration: none;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.Link:hover{
+    color: #0077ff;
+    border-color: #0077ff;
+    box-shadow: 0 6px 16px rgba(0, 119, 255, 0.4);
+    transform: scale(1.1);
+}
+
+.address{
+    margin-top: 5px;
+    color: rgba(255, 255, 255, 0.656);
+}
+
+/* Form section */
+.form_section{
+    width: 30%;
+    height: 100%;
+    padding: 2px 5px;
+    margin: 1% 1%;
+}
+
+/* Medium screens */
+@media (max-width: 768px) {
+    .skills_container{
+        display: none;
+    }
+    .footer_about_address{
+        flex-direction: column;
+    }
+    .first_section, .second_section{
+        width: 100%;
+    }
+    .second_section{
+        border-left: unset;
+        border-top: 1px solid rgba(245, 222, 179, 0.418);
+    }
+    .all_footer_address_skills{
+        width: 60%;
+    }
+    .form_section {
+        width: 50%;
+max-width: 700px;
+    }
+.form-title {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: #fcfcfca3;
+}
+.content_midia{
+    flex-wrap: wrap;
+    padding: 0px 0px;
+}
+ .content_midia_span .Link{
+        width: 28px;
+        height: 28px;
+        font-size: 14px;
+        margin-left: 4px;
+    }
+}
+
+/* Small screens */
+@media (max-width: 495px) {
+    .footer_container {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .footer{
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .all_footer_address_skills{
+        width: 100%;
+        border: unset;
+    }
+
+    .footer_about_address{
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .first_section, .second_section{
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+        border: none;
+    }
+
+    .second_section{
+        padding: 1px 12px;
+        border-top: 1px
+         solid rgba(245, 222, 179, 0.418);
+    }
+
+    .skills_container_main{
+        align-items: center;
+        gap: 8px;
+    }
+
+    .content_midia{
+        gap: 1px;
+        /* margin-top: 10px; */
+    padding: 5px 1px  ;
+    }
+
+    .first_section p{
+        font-size: 0.95rem; /* paragraph slightly smaller than heading */
+    }
+
+    .address{
+        font-size: 0.95rem;
+        margin-top: 10px;
+    }
+
+    .form_section{
+        width: 100%;
+    }
+}

@@ -1,0 +1,222 @@
+
+
+/* ++++++++++++++++++++++++++++++SKILLS++++++++++++++++++++++++ */
+
+.container {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+.grid {
+  padding: 20px;
+  max-width: 90%;
+}
+.title{
+  color: rgba(255, 255, 255, 0.471);
+}
+.name{
+  color: aqua;
+}
+.card {
+    margin-bottom: 1%;
+    border-radius: 15px;
+    padding: 16px;
+    border: 1px solid white;
+}
+.card .description {
+  margin-top: 5px;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.769);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ++++++++++++++++++++++++++++++++++++++++++++Exprience ++++++++++++++++++++++++++++++++++ */
+
+
+
+
+.experience {
+  width: 90%;
+  margin: auto;
+  padding-bottom: 2%;
+}
+
+.experience-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: rgba(255, 255, 255, 0.488);
+
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.experience-card {
+  /* border: 1px solid rgba(255, 255, 255, 0.905); */
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.experience-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.experience-icon {
+  font-size: 1.8rem;
+  background: #e6f0ff;
+  color: #1a73e8;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.role {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0;
+  color: aquamarine;
+}
+
+.company {
+  margin: 2px 0;
+  color: rgba(0, 255, 255, 0.764);
+  font-size: 0.95rem;
+}
+
+.duration {
+  font-size: 0.85rem;
+  color: #b6b6b6;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #b0b0b0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contact {
+  padding: 60px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.contact-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: rgba(255, 255, 255, 0.418);
+}
+
+.contact-card {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 25px 30px;
+  border-radius: 15px;
+  border: 1px solid #eee;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.contact-info {
+  font-size: 1rem;
+  margin: 15px 0;
+  color: #b6b6b6;
+  line-height: 1.6;
+}
+
+.contact-info strong {
+  color: aquamarine;
+}
+
+.contact-link {
+  color: #1a73e8;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+  color: #0d47a1;
+  text-decoration: underline;
+}
+
+
+
+
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .card{
+    margin-top: 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .name {
+    font-size: 1rem;
+    /* color: blue; */
+  }
+  .card .description {
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-top: 5px;
+  }
+  .card {
+    background: transparent;
+    border: 2px solid #fff5f5cd;
+    margin-top: 3%;
+  }
+  .experience-title{
+    font-size: 1.5rem;
+    margin-top: 25px;
+    margin-bottom: 15px;
+  }
+  .title{
+    font-size: 1.5rem;
+    margin-top: 25px;
+  }
+}

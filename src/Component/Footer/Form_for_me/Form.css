@@ -1,0 +1,100 @@
+
+
+.form-wrapper {
+  width: 100%;
+  max-width: 600px;
+  padding: 0px 11px ;
+  position: relative;
+}
+
+.form {
+  width: 100%;
+  height: fit-content;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  /* border: 2px solid rgb(0, 255, 64); */
+}
+
+.form-title {
+  margin-bottom: 10px;
+  font-size: 1.6rem;
+  color: #fcfcfc;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 3px;
+  border: 1px solid #000000;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+input{
+    color: #000000;
+}
+textarea{
+    color: #000000;
+}
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: rgb(242, 240, 240);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+}
+
+.error {
+  color: red;
+  font-size: 0.85rem;
+}
+
+.success {
+  color: green;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 495px) {
+  .form {
+    padding: 7px;
+    gap: 2px;
+  }
+
+  .form-title {
+    font-size: 1rem;
+  }
+  label{
+    font-size: 0.90;
+    color: rgba(255, 255, 255, 0.637);
+  }
+  .form-wrapper{
+    padding: unset;
+  }
+.form-wrapper button{
+  padding: 3px;
+  margin: 10px;
+  width: 100px;
+}
+.I_2{
+  width: 83%;
+}
+input{
+  padding: 0px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.556);
+}
+textarea{
+  width: 70%;
+  background: transparent;
+   border: 1px solid rgba(255, 255, 255, 0.556)
+}
+}
